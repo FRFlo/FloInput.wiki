@@ -61,19 +61,20 @@ end)
 -- Show a text input dialog
 TriggerEvent('FloInput:create', 'Enter a text', 'text', {
     minLength = 1,
-    maxLength = 10,
-    placeholder = 'Enter a text between 1 and 10 characters',
+    maxLength = 256,
+    placeholder = 'Enter a text between 1 and 256 characters',
     value = 'Hello World!'
 }, function(data)
     print('You entered: ' .. data)
 end)
 
 -- Show a small text input dialog
-TriggerEvent('FloInput:create', 'Enter a small text', 'small_text', {
+TriggerEvent('FloInput:create', 'Enter a small password', 'small_text', {
     minLength = 1,
     maxLength = 10,
-    placeholder = 'Enter a small text between 1 and 10 characters',
-    value = 'Hello World!'
+    placeholder = 'Enter a small password between 1 and 10 characters',
+    value = 'Hello World!',
+    secret = true
 }, function(data)
     print('You entered: ' .. data)
 end)
